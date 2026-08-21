@@ -18,4 +18,4 @@ Java · Spring Boot · TypeScript · React · Angular · PostgreSQL · Python ·
 
 #### Contact
 
-[Portfolio](https://powan55.github.io/) · [Résumé](https://powan55.github.io/assets/resume/Laxmi-Poudel-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/laxmi-poudel-b8379b166/) · laxmipoudel311@gmail.com
+[Portfolio](https://powan55.github.io/) · [Resume](https://powan55.github.io/assets/resume/Laxmi-Poudel-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/laxmi-poudel-b8379b166/) · laxmipoudel311@gmail.com
